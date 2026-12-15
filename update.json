@@ -1,6 +1,6 @@
 {
-  "versionCode": 5,
-  "versionName": "1.4",
-  "apk": "https://raw.githubusercontent.com/Hammudi1989/coverdeck-updates/main/CoverDeck-1.4.apk",
-  "notes": "Samsung-Navigationsleiste, Lautstärke-Anzeige, mehr Apps auf der Startseite, Benachrichtigungen öffnen repariert, automatische Updates."
+  "versionCode": 6,
+  "versionName": "1.5",
+  "apk": "https://raw.githubusercontent.com/Hammudi1989/coverdeck-updates/main/CoverDeck-1.5.apk",
+  "notes": "Neues modernes Design im One-UI-Stil: Symbole, runde Schnellschalter, Milchglas-Hintergrund, flüssigere Seitenwechsel, Widgets anordnen, Bilder zoomen, Emoji-Antworten."
 }
