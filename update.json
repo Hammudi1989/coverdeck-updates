@@ -1,6 +1,6 @@
 {
-  "versionCode": 8,
-  "versionName": "1.7",
-  "apk": "https://raw.githubusercontent.com/Hammudi1989/coverdeck-updates/main/CoverDeck-1.7.apk",
-  "notes": "Updates laufen jetzt über den normalen Android-Installer. Enthält alles aus 1.6: Raster-Startseite, Dock, Ordner, Sperrbildschirm, Video-Hintergründe."
+  "versionCode": 9,
+  "versionName": "1.8",
+  "apk": "https://raw.githubusercontent.com/Hammudi1989/coverdeck-updates/main/CoverDeck-1.8.apk",
+  "notes": "Viel flüssiger, Rand leuchtet nur kurz bei neuen Mitteilungen, nach dem Schließen einer App direkt zurück zu CoverDeck, Symbole passen ins Raster."
 }
