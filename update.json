@@ -1,6 +1,6 @@
 {
-  "versionCode": 9,
-  "versionName": "1.8",
-  "apk": "https://raw.githubusercontent.com/Hammudi1989/coverdeck-updates/main/CoverDeck-1.8.apk",
-  "notes": "Viel flüssiger, Rand leuchtet nur kurz bei neuen Mitteilungen, nach dem Schließen einer App direkt zurück zu CoverDeck, Symbole passen ins Raster."
+  "versionCode": 10,
+  "versionName": "1.9",
+  "apk": "https://raw.githubusercontent.com/Hammudi1989/coverdeck-updates/main/CoverDeck-1.9.apk",
+  "notes": "Alles frei verteilen: feines Raster, jedes Element (auch Uhr und Apps) direkt auf dem Bildschirm in der Größe ziehen. Nutzt den ganzen Bildschirm, nur die Kameras bleiben frei."
 }
