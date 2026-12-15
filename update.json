@@ -1,6 +1,6 @@
 {
-  "versionCode": 6,
-  "versionName": "1.5",
-  "apk": "https://raw.githubusercontent.com/Hammudi1989/coverdeck-updates/main/CoverDeck-1.5.apk",
-  "notes": "Neues modernes Design im One-UI-Stil: Symbole, runde Schnellschalter, Milchglas-Hintergrund, flüssigere Seitenwechsel, Widgets anordnen, Bilder zoomen, Emoji-Antworten."
+  "versionCode": 7,
+  "versionName": "1.6",
+  "apk": "https://raw.githubusercontent.com/Hammudi1989/coverdeck-updates/main/CoverDeck-1.6.apk",
+  "notes": "Startseite als freies Raster mit Dock, Ordnern und Widgets, eigener Sperrbildschirm, GIF- und Video-Hintergründe, Tasten neben den Kameras, Samsung-Navigation in Apps, Musik-Warteschlange."
 }
