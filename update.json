@@ -1,6 +1,6 @@
 {
-  "versionCode": 10,
-  "versionName": "1.9",
-  "apk": "https://raw.githubusercontent.com/Hammudi1989/coverdeck-updates/main/CoverDeck-1.9.apk",
-  "notes": "Alles frei verteilen: feines Raster, jedes Element (auch Uhr und Apps) direkt auf dem Bildschirm in der Größe ziehen. Nutzt den ganzen Bildschirm, nur die Kameras bleiben frei."
+  "versionCode": 11,
+  "versionName": "2.0",
+  "apk": "https://raw.githubusercontent.com/Hammudi1989/coverdeck-updates/main/CoverDeck-2.0.apk",
+  "notes": "Flüssiger: Seiten folgen dem Schwung des Fingers. Beim Einschalten direkt die Startseite. Apps frei hinlegen, eng nebeneinander und in der Größe ziehbar. Schnellere Rückkehr aus Apps, Banking-Apps werden nicht mehr geschlossen."
 }
