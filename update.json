@@ -1,6 +1,6 @@
 {
-  "versionCode": 7,
-  "versionName": "1.6",
-  "apk": "https://raw.githubusercontent.com/Hammudi1989/coverdeck-updates/main/CoverDeck-1.6.apk",
-  "notes": "Startseite als freies Raster mit Dock, Ordnern und Widgets, eigener Sperrbildschirm, GIF- und Video-Hintergründe, Tasten neben den Kameras, Samsung-Navigation in Apps, Musik-Warteschlange."
+  "versionCode": 8,
+  "versionName": "1.7",
+  "apk": "https://raw.githubusercontent.com/Hammudi1989/coverdeck-updates/main/CoverDeck-1.7.apk",
+  "notes": "Updates laufen jetzt über den normalen Android-Installer. Enthält alles aus 1.6: Raster-Startseite, Dock, Ordner, Sperrbildschirm, Video-Hintergründe."
 }
