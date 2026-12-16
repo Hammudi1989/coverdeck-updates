@@ -1,6 +1,6 @@
 {
-  "versionCode": 14,
-  "versionName": "2.3",
-  "apk": "https://raw.githubusercontent.com/Hammudi1989/coverdeck-updates/main/CoverDeck-2.3.apk",
-  "notes": "Lautstärke-Balken bei Laut/Leise, Schnelleinstellungen von oben herunterziehen (Taschenlampe, WLAN, Bluetooth …), Musik lässt sich immer starten, Samsungs Oberfläche blitzt nicht mehr auf."
+  "versionCode": 15,
+  "versionName": "2.4",
+  "apk": "https://raw.githubusercontent.com/Hammudi1989/coverdeck-updates/main/CoverDeck-2.4.apk",
+  "notes": "Schnellfeld lässt sich wieder hochschieben, Lautstärke fürs ganze Handy (Medien, Klingelton, Mitteilungen, System), ||| zeigt offene Apps zum Schließen, Banner für neue Mitteilungen."
 }
