@@ -1,6 +1,6 @@
 {
-  "versionCode": 12,
-  "versionName": "2.1",
-  "apk": "https://raw.githubusercontent.com/Hammudi1989/coverdeck-updates/main/CoverDeck-2.1.apk",
-  "notes": "Komplett neues Design: animierter Farbverlauf-Hintergrund, Glas-Optik, große moderne Uhr mit Farbverlauf, kräftigere Schrift. Plus alles aus 2.0: flüssigeres Blättern, direkt zur Startseite, freie Platzierung."
+  "versionCode": 13,
+  "versionName": "2.2",
+  "apk": "https://raw.githubusercontent.com/Hammudi1989/coverdeck-updates/main/CoverDeck-2.2.apk",
+  "notes": "Neuer Look wie CoverScreen OS 9: Nordlicht-Hintergrund, gläserne Uhr, Dock direkt neben den Kameras ohne Leiste, blaue Mitteilungspunkte, Suche und Sortieren neben den Kameras."
 }
