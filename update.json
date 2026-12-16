@@ -1,6 +1,6 @@
 {
-  "versionCode": 13,
-  "versionName": "2.2",
-  "apk": "https://raw.githubusercontent.com/Hammudi1989/coverdeck-updates/main/CoverDeck-2.2.apk",
-  "notes": "Neuer Look wie CoverScreen OS 9: Nordlicht-Hintergrund, gläserne Uhr, Dock direkt neben den Kameras ohne Leiste, blaue Mitteilungspunkte, Suche und Sortieren neben den Kameras."
+  "versionCode": 14,
+  "versionName": "2.3",
+  "apk": "https://raw.githubusercontent.com/Hammudi1989/coverdeck-updates/main/CoverDeck-2.3.apk",
+  "notes": "Lautstärke-Balken bei Laut/Leise, Schnelleinstellungen von oben herunterziehen (Taschenlampe, WLAN, Bluetooth …), Musik lässt sich immer starten, Samsungs Oberfläche blitzt nicht mehr auf."
 }
