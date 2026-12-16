@@ -1,6 +1,6 @@
 {
-  "versionCode": 11,
-  "versionName": "2.0",
-  "apk": "https://raw.githubusercontent.com/Hammudi1989/coverdeck-updates/main/CoverDeck-2.0.apk",
-  "notes": "Flüssiger: Seiten folgen dem Schwung des Fingers. Beim Einschalten direkt die Startseite. Apps frei hinlegen, eng nebeneinander und in der Größe ziehbar. Schnellere Rückkehr aus Apps, Banking-Apps werden nicht mehr geschlossen."
+  "versionCode": 12,
+  "versionName": "2.1",
+  "apk": "https://raw.githubusercontent.com/Hammudi1989/coverdeck-updates/main/CoverDeck-2.1.apk",
+  "notes": "Komplett neues Design: animierter Farbverlauf-Hintergrund, Glas-Optik, große moderne Uhr mit Farbverlauf, kräftigere Schrift. Plus alles aus 2.0: flüssigeres Blättern, direkt zur Startseite, freie Platzierung."
 }
