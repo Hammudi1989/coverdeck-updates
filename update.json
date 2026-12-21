@@ -1,6 +1,6 @@
 {
-  "versionCode": 16,
-  "versionName": "2.5",
-  "apk": "https://raw.githubusercontent.com/Hammudi1989/coverdeck-updates/main/CoverDeck-2.5.apk",
-  "notes": "Tasten ||| ▢ ‹ jetzt unten neben der Kamera, an der Stelle der drei kleinen Apps."
+  "versionCode": 17,
+  "versionName": "2.6",
+  "apk": "https://raw.githubusercontent.com/Hammudi1989/coverdeck-updates/main/CoverDeck-2.6.apk",
+  "notes": "Absturzschutz: Fehler werden abgefangen und mitgeschrieben. Neuer Bereich „Fehlerbericht“ in den Einstellungen zum Teilen."
 }
