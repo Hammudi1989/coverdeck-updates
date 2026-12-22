@@ -1,6 +1,6 @@
 {
-  "versionCode": 20,
-  "versionName": "3.2",
-  "apk": "https://raw.githubusercontent.com/Hammudi1989/coverdeck-updates/main/CoverDeck-3.2.apk",
-  "notes": "Lauter/Leiser schließt geöffnete Apps nicht mehr. In Apps gibt es nur noch die originale Navigationsleiste von Samsung."
+  "versionCode": 21,
+  "versionName": "3.3",
+  "apk": "https://raw.githubusercontent.com/Hammudi1989/coverdeck-updates/main/CoverDeck-3.3.apk",
+  "notes": "Die Navigationstasten bleiben auch bei offener Tastatur sichtbar. Suchergebnisse stehen jetzt als Reihe direkt über dem Suchfeld."
 }
