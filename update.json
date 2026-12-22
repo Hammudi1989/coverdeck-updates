@@ -1,6 +1,6 @@
 {
-  "versionCode": 19,
-  "versionName": "3.1",
-  "apk": "https://raw.githubusercontent.com/Hammudi1989/coverdeck-updates/main/CoverDeck-3.1.apk",
-  "notes": "Neues Design: Dock mit Ordnern neben den Kameras, Tasten darunter, neue App-Liste, Seitenübersicht. Absturz behoben, Schnellfeld lässt sich überall hochschieben."
+  "versionCode": 20,
+  "versionName": "3.2",
+  "apk": "https://raw.githubusercontent.com/Hammudi1989/coverdeck-updates/main/CoverDeck-3.2.apk",
+  "notes": "Lauter/Leiser schließt geöffnete Apps nicht mehr. In Apps gibt es nur noch die originale Navigationsleiste von Samsung."
 }
