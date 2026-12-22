@@ -1,6 +1,6 @@
 {
-  "versionCode": 17,
-  "versionName": "2.6",
-  "apk": "https://raw.githubusercontent.com/Hammudi1989/coverdeck-updates/main/CoverDeck-2.6.apk",
-  "notes": "Absturzschutz: Fehler werden abgefangen und mitgeschrieben. Neuer Bereich „Fehlerbericht“ in den Einstellungen zum Teilen."
+  "versionCode": 18,
+  "versionName": "3.0",
+  "apk": "https://raw.githubusercontent.com/Hammudi1989/coverdeck-updates/main/CoverDeck-3.0.apk",
+  "notes": "Neues Design: Dock mit Ordnern neben den Kameras, Tasten darunter, neue App-Liste mit Kategorien, Seitenübersicht, Lichtsaum um die Kameras. Mehrere Fehler behoben."
 }
