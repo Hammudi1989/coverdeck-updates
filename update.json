@@ -1,6 +1,6 @@
 {
-  "versionCode": 22,
-  "versionName": "3.4",
-  "apk": "https://raw.githubusercontent.com/Hammudi1989/coverdeck-updates/main/CoverDeck-3.4.apk",
-  "notes": "Fehler behoben: Die Tastatur ging bei der App-Suche ständig auf und zu und verdeckte die Tasten. Die Suche lässt sich jetzt auch mit ✕ schließen."
+  "versionCode": 23,
+  "versionName": "3.5",
+  "apk": "https://raw.githubusercontent.com/Hammudi1989/coverdeck-updates/main/CoverDeck-3.5.apk",
+  "notes": "App-Suche: Suchbegriff und Treffer bleiben stehen, wenn du die Tastatur zuklappst oder Enter drückst. Enthält auch die Korrektur für die auf- und zugehende Tastatur."
 }
