@@ -1,6 +1,6 @@
 {
-  "versionCode": 24,
-  "versionName": "3.6",
-  "apk": "https://raw.githubusercontent.com/Hammudi1989/coverdeck-updates/main/CoverDeck-3.6.apk",
-  "notes": "Anrufe: CoverDeck zeigt jetzt auch bei normalen Telefonanrufen, wer anruft – mit Annehmen und Ablehnen. Tipp: In den Einstellungen unter Einrichtung „Telefon“ erlauben."
+  "versionCode": 25,
+  "versionName": "3.7",
+  "apk": "https://raw.githubusercontent.com/Hammudi1989/coverdeck-updates/main/CoverDeck-3.7.apk",
+  "notes": "Stabiler: Oberfläche bleibt nicht mehr hängen oder verschwindet. Anrufe erscheinen auch in geöffneten Apps mit Namen. Bitte in den Einstellungen „Telefon & Kontakte“ erlauben."
 }
